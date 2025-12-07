@@ -1,0 +1,234 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;South Korea Winter Trip Planner&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body { font-family: system-ui, sans-serif; margin: 0; background:#f5f5f7; color:#111; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header { padding: 16px; background:#111827; color:#fff; text-align:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>main { padding: 16px; max-width: 960px; margin: 0 auto; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tabs { display:flex; gap:8px; overflow-x:auto; margin-bottom:12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tab-btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex:1; padding:8px; border:none; border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:#e5e7eb; font-size:14px; cursor:pointer; white-space:nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tab-btn.active { background:#2563eb; color:#fff; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section { display:none; background:#fff; border-radius:8px; padding:12px 14px; margin-bottom:16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section.active { display:block; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h2 { margin:4px 0 8px; font-size:18px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h3 { margin:8px 0 4px; font-size:15px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ul { padding-left:18px; margin:4px 0 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>li { margin-bottom:4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.day-tag { font-weight:600; color:#2563eb; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.city-tag { font-weight:600; color:#6b21a8; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.note { font-size:13px; color:#4b5563; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; background:#eff6ff; margin-right:4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card { background:#fff; border-radius:8px; padding:10px 12px; box-shadow:0 1px 2px rgba(0,0,0,.04); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge { font-size:11px; background:#fee2e2; color:#b91c1c; border-radius:999px; padding:2px 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;Seoul ⇄ Busan Winter Planner&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p style="font-size:13px;margin-top:4px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Feb 1 (15:40 arrival) – Feb 12 (08:40 departure) • Start &amp; end in Seoul • Busan in the middle</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/p&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="tabs"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="tab-btn active" data-tab="itinerary"&gt;Itinerary&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="tab-btn" data-tab="seoul"&gt;Seoul Details&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="tab-btn" data-tab="busan"&gt;Busan Details&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="tab-btn" data-tab="food"&gt;Native Food&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="tab-btn" data-tab="logistics"&gt;Logistics &amp; Packing&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- ITINERARY --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="itinerary" class="active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Day‑by‑Day Plan&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Adjust exact dates to match flight times; this is optimised for winter in Seoul &amp; Busan using KTX high‑speed trains and common 10‑day routes.[web:5][web:6][web:15]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 1 – Seoul&lt;/span&gt; • Arrival &amp; Myeongdong&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Arrive Incheon → AREX or limo bus to hotel in &lt;b&gt;Myeongdong&lt;/b&gt; (good for first‑timers, food &amp; shopping).[web:59][web:63][web:67]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Light walk around Myeongdong street food stalls; early night to recover from flight.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 2 – Seoul&lt;/span&gt; • Palaces &amp; Bukchon&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Gyeongbokgung Palace, National Folk Museum, Bukchon Hanok Village and Insadong tea houses.[web:5][web:9]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Evening at Cheonggyecheon Stream or N‑Seoul Tower for city night view.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 3 – Seoul&lt;/span&gt; • DMZ or Nami + Garden of Morning Calm&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Option 1: Guided DMZ tour (history &amp; observatory views). <span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Option 2: Nami Island + Garden of Morning Calm for winter scenery and lights.[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Dinner at Gwangjang Market for street food like bindaetteok and mayak gimbap.[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 4 – Seoul&lt;/span&gt; • Modern Seoul&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Explore Hongdae (youth culture, cafes, shopping) or Gangnam COEX area.[web:59]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Evening jjimjilbang (sauna) experience such as Siloam or Dragon Hill.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 5 – To Busan&lt;/span&gt; • KTX &amp; Gwangalli&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Morning: KTX Seoul → Busan (~2.5–3 hrs). Book seats in advance via Korail or apps.[web:47][web:52][web:57]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Afternoon: BIFF Square, Nampo‑dong streets.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Night: Gwangalli Beach for Gwangan Bridge lights; seafood dinner nearby.[web:6][web:60]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 6 – Busan&lt;/span&gt; • Haeundae &amp; Sky Capsule&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Visit Haedong Yonggungsa seaside temple, then Haeundae Beach &amp; Sea Life Aquarium.[web:60][web:66]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Cheongsapo Sky Capsule &amp; Glass Bridge for coastal views; try dwaeji‑gukbap (pork soup) in the evening.[web:12]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 7 – Busan&lt;/span&gt; • Gamcheon or Gyeongju&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Option 1: Gamcheon Culture Village + Jagalchi Fish Market + Spa Land Centum City.[web:6][web:60][web:68]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Option 2: Day trip to historic &lt;b&gt;Gyeongju&lt;/b&gt; by KTX (~30–40 min) for tombs and temples.[web:6]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 8 – Back to Seoul&lt;/span&gt; • Shopping&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Morning KTX Busan → Seoul; check back into Seoul hotel (consider Hongdae or Insadong for change of vibe).[web:5][web:59]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Afternoon/evening shopping: Myeongdong cosmetics, Namdaemun or Dongdaemun markets.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 9 – Seoul&lt;/span&gt; • Bukhansan or Theme Park&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Active: Winter hike in Bukhansan National Park (easy trail, microspikes helpful in snow).[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Relaxed: Lotte World or COEX Starfield Library + aquarium.[web:6]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 10 – Seoul&lt;/span&gt; • Free buffer day&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Catch any missed spots, café‑hopping, or half‑day trip to Suwon Fortress or Jeonju Hanok Village (longer day).[web:6][web:9]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Pack, tax‑refund shopping, early night for flight.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;&lt;span class="day-tag"&gt;Day 11 – Departure&lt;/span&gt;&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Early transfer to airport for 08:40 flight; aim to reach 3 hours before departure.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- SEOUL DETAILS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="seoul"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Seoul Focus&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Best Areas to Stay&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Myeongdong&lt;/b&gt; – central, great for shopping &amp; first‑time visitors.[web:59][web:63][web:67]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Hongdae&lt;/b&gt; – nightlife, cafes, younger vibe.[web:59]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Insadong/Bukchon&lt;/b&gt; – traditional hanok feel near palaces.[web:59][web:61][web:65]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Winter Highlights&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Palaces (Gyeongbokgung, Changdeokgung) with snow chances in Feb.[web:51]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Nami Island &amp; Garden of Morning Calm light festival.[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Indoor fun: COEX Mall, museums, themed cafés.[web:59]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="note"&gt;&lt;span class="badge"&gt;Weather&lt;/span&gt; Expect roughly −4°C to 5°C with wind; sidewalks may be icy, so use good shoes and layers.[web:51][web:53]&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- BUSAN DETAILS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="busan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Busan Focus&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Busan is cooler but less icy, with temps near 2–8°C in February.[web:55][web:58][web:60]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Key Areas&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Haeundae&lt;/b&gt; – beach, aquarium, sky capsule access.[web:60][web:66]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Gwangalli&lt;/b&gt; – best night views of Gwangan Bridge.[web:6][web:60]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Nampo‑dong&lt;/b&gt; – markets, BIFF Square, Jagalchi Fish Market.[web:6][web:68]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Winter Activities&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Haedong Yonggungsa, Gamcheon Culture Village, Spa Land.[web:6][web:60][web:68]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Sea Life Aquarium, Oryukdo Skywalk, Taejongdae Resort Park.[web:60][web:66]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;Lunar New Year events at local temples if dates align.[web:60]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- FOOD --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="food"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Native Food Checklist&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Many markets and eateries in Seoul &amp; Busan specialise in these; use this as a tasting checklist.[web:5][web:6]</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;span class="pill"&gt;Seoul&lt;/span&gt; Gwangjang Market – bindaetteok, tteokbokki, mayak gimbap.[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;span class="pill"&gt;Nationwide&lt;/span&gt; Korean BBQ (samgyeopsal), kimchi jjigae, doenjang jjigae.[web:5]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;span class="pill"&gt;Busan&lt;/span&gt; Dwaeji‑gukbap (pork soup), fresh seafood at Jagalchi Market.[web:6][web:12]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;span class="pill"&gt;Winter&lt;/span&gt; Hotteok (sweet pancakes), fish cake skewers, street‑cart odeng.[web:64]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;&lt;span class="pill"&gt;Drinks&lt;/span&gt; Soju, makgeolli, and warm corn tea in traditional bars.[web:5]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- LOGISTICS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="logistics"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Logistics &amp; Packing&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;Trains &amp; Transport&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;KTX Seoul ↔ Busan: about 2.5–3 hours; reserve seats on Korail website or apps, especially for weekend trains.[web:47][web:50][web:52][web:57]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;T‑money transit card works on subways, buses, and some taxis across both cities.[web:48]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;Winter Packing&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Down jacket, thermal base layers, gloves, beanie, scarf; waterproof sneakers or boots for icy streets.[web:48][web:51][web:53]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;li&gt;Hand warmers, lip balm, moisturiser; portable battery and SIM/eSIM for navigation.[web:48]&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1">&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const buttons = document.querySelectorAll('.tab-btn');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const sections = document.querySelectorAll('section');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>buttons.forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>btn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>buttons.forEach(b =&gt; b.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sections.forEach(s =&gt; s.classList.remove('active'));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById(btn.dataset.tab).classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
